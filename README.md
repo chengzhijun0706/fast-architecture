@@ -1,3 +1,5 @@
+
+
 # fast-architecture 一套基础的以MVP为基础的快速开发架构
 [![JCenter](https://img.shields.io/badge/%20JCenter%20-1.0.0-5bc0de.svg)](https://bintray.com/element/maven/fast-architecture/_latestVersion)
 
@@ -12,7 +14,7 @@ implementation 'com.github.chengzhijun0706:fast-architecture:1.0.0'
 ```
 #### 2.实现ConfigModule类，配置BaseUrl以及其他配置（参考demo中的GlobalConfiguration）
 
-#### 3.在AndroidManifest.xml中配置ConfigModule
+#### 3.在AndroidManifest.xml的 `<application>` 标签中配置ConfigModule
 ```
 <meta-data
      android:name="ConfigModule实现类的完整名字"
